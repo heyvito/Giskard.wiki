@@ -48,4 +48,5 @@ O nosso dash atualiza a cada 10 minutinhos :clock1:
 S I M, pode começar já :) 
  
 um beijo no coração de vocês e façam bom uso,
+
 ass.: Alex, John e Pagu.  <3
