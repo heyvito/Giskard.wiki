@@ -8,4 +8,4 @@ E ele te coloca de spaces!
 
 Quem tiver sugestão de frase, me manda em private que eu implemento!
 
-- John
+Ass: John
